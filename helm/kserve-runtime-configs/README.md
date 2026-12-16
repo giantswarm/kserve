@@ -154,7 +154,7 @@ multinode runtime follows `huggingfaceserver.image`), and rendering fails when n
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | KServe Team |  | <https://github.com/kserve/kserve> |
 
